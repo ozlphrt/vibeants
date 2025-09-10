@@ -2,6 +2,40 @@
 
 An interactive web-based simulation that demonstrates how ants find food and optimize their paths using pheromone trails. This project showcases the fascinating emergent behavior of ant colonies and their applications in computer science.
 
+## 🎮 Live Demo
+
+**[🚀 Try the Simulation Now](https://ozlphrt.github.io/vibeants/)**
+
+![Simulation Screenshot](https://via.placeholder.com/800x400/0a0a0a/ffffff?text=Ant+Simulation+Demo)
+
+*Watch ants find food, lay pheromone trails, and optimize their paths in real-time!*
+
+## 🔄 Current Status: Major Refactoring in Progress
+
+**Version 2.0.0** - This project is currently undergoing a major refactoring to improve performance, architecture, and user experience. The current live demo represents the legacy version, while we work on the next generation.
+
+### What's Coming in v2.0.0
+- **🚀 Performance:** 60fps with 1000+ ants (currently drops below 30fps)
+- **🏗️ Architecture:** Modular, maintainable codebase (currently 2160+ line single file)
+- **🎨 UI/UX:** Dark theme with glass panels and hover-drag controls
+- **🧪 Testing:** Comprehensive test coverage and quality assurance
+- **📚 Documentation:** Complete technical documentation and setup guides
+
+### Development Progress
+- **Phase 1:** Foundation & Documentation ✅ (25% complete)
+- **Phase 2:** Architecture & Performance 🔄 (Starting soon)
+- **Phase 3:** UI/UX Redesign 📋 (Planned)
+- **Phase 4:** Testing & Deployment 📋 (Planned)
+
+**Target Completion:** February 13, 2025
+
+### 📋 Documentation
+- **[Project Overview](docs/PROJECT_OVERVIEW.md)** - Goals, architecture, and current status
+- **[Task List](docs/TASK_LIST.md)** - Detailed implementation plan and progress tracking
+- **[Technical Setup](docs/TECHNICAL_SETUP.md)** - Development environment and build configuration
+- **[Product Requirements](docs/PRD.md)** - Comprehensive requirements and specifications
+- **[Completion Reports](docs/COMPLETION_REPORTS.md)** - Progress tracking and quality metrics
+
 ## 🌟 Features
 
 ### Interactive Simulation

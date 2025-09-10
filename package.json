@@ -1,0 +1,83 @@
+{
+  "name": "ant-foraging-simulation",
+  "version": "2.0.0",
+  "description": "High-performance ant foraging simulation with emergent behavior and path optimization",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix",
+    "format": "prettier --write src/",
+    "deploy": "npm run build && gh-pages -d dist",
+    "start": "npm run dev"
+  },
+  "keywords": [
+    "ant",
+    "simulation",
+    "foraging",
+    "pheromone",
+    "optimization",
+    "emergent-behavior",
+    "swarm-intelligence",
+    "pathfinding",
+    "education",
+    "interactive"
+  ],
+  "author": "Development Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ozlphrt/vibeants.git"
+  },
+  "homepage": "https://ozlphrt.github.io/vibeants/",
+  "bugs": {
+    "url": "https://github.com/ozlphrt/vibeants/issues"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21",
+    "stats.js": "^0.17.0"
+  },
+  "devDependencies": {
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^4.15.1",
+    "jest": "^29.6.0",
+    "@babel/core": "^7.22.0",
+    "@babel/preset-env": "^7.22.0",
+    "babel-jest": "^29.6.0",
+    "eslint": "^8.45.0",
+    "prettier": "^3.0.0",
+    "husky": "^8.0.3",
+    "lint-staged": "^13.2.0",
+    "gh-pages": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "Chrome >= 90",
+    "Firefox >= 88",
+    "Safari >= 14",
+    "Edge >= 90"
+  ],
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged"
+    }
+  },
+  "lint-staged": {
+    "*.js": [
+      "eslint --fix",
+      "prettier --write",
+      "git add"
+    ]
+  }
+}
